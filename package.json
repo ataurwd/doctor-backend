@@ -4,8 +4,8 @@
   "description": "Node.js + Express + MongoDB Backend for Dr. Md. Kamrul Hasan Sajib Rheumatology Website",
   "main": "src/server.js",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "node --watch src/server.js",
+    "start": "node init && node src/server.js",
+    "dev": "node init && node --watch src/server.js",
     "test": "node src/scripts/smoke-test.js",
     "seed": "node src/seed/runSeed.js"
   },
